@@ -21,7 +21,7 @@ export default function Hero() {
       <motion.div
         className="absolute inset-0 w-full h-full"
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')",
+          backgroundImage: "url('https://images.pexels.com/photos/29296624/pexels-photo-29296624.jpeg?cs=srgb&dl=pexels-raulling-29296624.jpg&fm=jpg')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           y: backgroundY,

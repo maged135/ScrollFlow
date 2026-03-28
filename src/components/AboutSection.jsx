@@ -22,7 +22,7 @@ export default function AboutSection() {
     <section 
       ref={sectionRef}
       id="about" 
-      className="relative py-20 px-4 overflow-hidden bg-[url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-fixed bg-center"
+      className="relative py-20 px-4 overflow-hidden bg-[url('https://www.newphotodownload.info/wp-content/uploads/2019/04/%D8%AE%D9%84%D9%81%D9%8A%D8%A7%D8%AA-%D8%B3%D8%B7%D8%AD-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8-%D9%88%D9%84%D8%A7%D8%A8-%D8%AA%D9%88%D8%A8-2-1.jpeg')] bg-cover bg-fixed bg-center"
     >
       <div className="absolute inset-0 bg-black/65" />
       
